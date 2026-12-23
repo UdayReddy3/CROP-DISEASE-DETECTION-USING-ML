@@ -1,0 +1,157 @@
+{
+  "dataset": "abdulrosyidkun/chili-leaf-disease-ponorogo-east-java",
+  "train": 313,
+  "test": 79,
+  "metrics": {
+    "Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "Leaf curl": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1-score": 0.975609756097561,
+      "support": 20.0
+    },
+    "Leaf spot": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "f1-score": 0.9230769230769231,
+      "support": 20.0
+    },
+    "Yellowing": {
+      "precision": 0.9047619047619048,
+      "recall": 0.9047619047619048,
+      "f1-score": 0.9047619047619048,
+      "support": 21.0
+    },
+    "accuracy": 0.9493670886075949,
+    "macro avg": {
+      "precision": 0.9511278195488722,
+      "recall": 0.9511904761904761,
+      "f1-score": 0.9508621459840972,
+      "support": 79.0
+    },
+    "weighted avg": {
+      "precision": 0.9493036388439453,
+      "recall": 0.9493670886075949,
+      "f1-score": 0.9490346023226544,
+      "support": 79.0
+    }
+  },
+  "labels": [
+    "Healthy",
+    "Leaf curl",
+    "Leaf spot",
+    "Yellowing"
+  ],
+  "confusion": [
+    [
+      18,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      19
+    ]
+  ],
+  "test_files": [
+    "chili_leaf_disease/curly/IMG-20251117-WA0058.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_122934.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0023.jpg",
+    "chili_leaf_disease/curly/IMG-20251114-WA0024.jpg",
+    "chili_leaf_disease/leaf_spot/IMG-20251117-WA0155.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0020.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0045.jpg",
+    "chili_leaf_disease/leaf_spot/IMG-20251117-WA0123.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_122540.jpg",
+    "chili_leaf_disease/leaf_spot/MVIMG_20251115_122349.jpg",
+    "chili_leaf_disease/yellow_light/IMG_20251117_122752.jpg",
+    "chili_leaf_disease/curly/IMG_1250.jpeg",
+    "chili_leaf_disease/leaf_spot/MVIMG_20251115_121638.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251115-WA0019.jpg",
+    "chili_leaf_disease/health/IMG-20251114-WA0018.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0070.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0075.jpg",
+    "chili_leaf_disease/health/IMG_1180.jpeg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_122800.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_123101.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_122544.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0077.jpg",
+    "chili_leaf_disease/health/IMG-20251114-WA0051.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_123148.jpg",
+    "chili_leaf_disease/curly/IMG_1273.jpeg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0074 (1).jpg",
+    "chili_leaf_disease/curly/IMG-20251115-WA0012.jpg",
+    "chili_leaf_disease/curly/IMG-20251114-WA0016.jpg",
+    "chili_leaf_disease/leaf_spot/MVIMG_20251115_121608.jpg",
+    "chili_leaf_disease/health/IMG-20251114-WA0062.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0026.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0065.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251115_122658.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251115-WA0021.jpg",
+    "chili_leaf_disease/health/IMG-20251114-WA0057.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0022.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251117-WA0129.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0032.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0049.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251115_122453.jpg",
+    "chili_leaf_disease/leaf_spot/MVIMG_20251115_122354.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0083.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0146.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251117-WA0178.jpg",
+    "chili_leaf_disease/health/IMG_1218.jpeg",
+    "chili_leaf_disease/health/IMG-20251114-WA0047.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0071.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0076.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0022.jpg",
+    "chili_leaf_disease/leaf_spot/IMG-20251117-WA0157.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0070.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251117_123031.jpg",
+    "chili_leaf_disease/leaf_spot/IMG_20251115_122722.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0025.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0069.jpg",
+    "chili_leaf_disease/leaf_spot/MVIMG_20251115_122226.jpg",
+    "chili_leaf_disease/health/IMG-20251114-WA0050.jpg",
+    "chili_leaf_disease/curly/IMG-20251114-WA0034.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251115-WA0026.jpg",
+    "chili_leaf_disease/curly/IMG-20251114-WA0008.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251117-WA0175.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0095.jpg",
+    "chili_leaf_disease/curly/IMG-20251114-WA0011.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0071.jpg",
+    "chili_leaf_disease/leaf_spot/IMG-20251114-WA0055.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0041.jpg",
+    "chili_leaf_disease/health/IMG-20251115-WA0035.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251115-WA0017.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251115-WA0029.jpg",
+    "chili_leaf_disease/curly/IMG-20251114-WA0004.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251114-WA0069.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251112-WA0008.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0035.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0094.jpg",
+    "chili_leaf_disease/leaf_spot/IMG-20251114-WA0079.jpg",
+    "chili_leaf_disease/health/IMG-20251117-WA0089.jpg",
+    "chili_leaf_disease/yellow_light/IMG-20251117-WA0130.jpg",
+    "chili_leaf_disease/curly/IMG-20251117-WA0042.jpg",
+    "chili_leaf_disease/health/IMG-20251115-WA0036.jpg"
+  ]
+}

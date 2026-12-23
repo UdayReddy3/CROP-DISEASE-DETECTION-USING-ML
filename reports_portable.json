@@ -1,0 +1,216 @@
+{
+  "cotton": {
+    "Alternaria leaf spot": [
+      34,
+      35
+    ],
+    "Bacterial blight": [
+      35,
+      39
+    ],
+    "Fusarium wilt": [
+      60,
+      63
+    ],
+    "Healthy": [
+      35,
+      35
+    ],
+    "Verticillium wilt": [
+      56,
+      58
+    ]
+  },
+  "sugarcane": {
+    "Healthy": [
+      63,
+      70
+    ],
+    "Mosaic": [
+      63,
+      70
+    ],
+    "Red rot": [
+      67,
+      70
+    ],
+    "Rust": [
+      59,
+      70
+    ],
+    "Yellow leaf": [
+      67,
+      70
+    ]
+  },
+  "maize": {
+    "Common rust": [
+      67,
+      70
+    ],
+    "Gray leaf spot": [
+      60,
+      70
+    ],
+    "Healthy": [
+      70,
+      70
+    ],
+    "Leaf blight": [
+      61,
+      70
+    ]
+  },
+  "potato": {
+    "Early blight": [
+      70,
+      70
+    ],
+    "Healthy": [
+      30,
+      31
+    ],
+    "Late blight": [
+      69,
+      70
+    ]
+  },
+  "pepper": {
+    "Bacterial spot": [
+      69,
+      70
+    ],
+    "Healthy": [
+      70,
+      70
+    ]
+  },
+  "tomato": {
+    "Bacterial spot": [
+      68,
+      70
+    ],
+    "Early blight": [
+      62,
+      70
+    ],
+    "Healthy": [
+      70,
+      70
+    ],
+    "Late blight": [
+      70,
+      70
+    ],
+    "Leaf mold": [
+      65,
+      70
+    ],
+    "Mosaic virus": [
+      69,
+      70
+    ],
+    "Septoria leaf spot": [
+      65,
+      70
+    ],
+    "Target spot": [
+      63,
+      70
+    ],
+    "Two-spotted spider mite": [
+      70,
+      70
+    ],
+    "Yellow leaf curl virus": [
+      69,
+      70
+    ]
+  },
+  "chilli": {
+    "Healthy": [
+      18,
+      18
+    ],
+    "Leaf curl": [
+      20,
+      20
+    ],
+    "Leaf spot": [
+      18,
+      20
+    ],
+    "Yellowing": [
+      19,
+      21
+    ]
+  },
+  "rice": {
+    "Bacterial leaf blight": [
+      43,
+      53
+    ],
+    "Brown spot": [
+      51,
+      70
+    ],
+    "Healthy": [
+      68,
+      70
+    ],
+    "Hispa damage": [
+      67,
+      70
+    ],
+    "Leaf blast": [
+      60,
+      70
+    ],
+    "Leaf scald": [
+      58,
+      70
+    ],
+    "Narrow brown leaf spot": [
+      57,
+      70
+    ]
+  },
+  "auto": {
+    "chilli": [
+      79,
+      79
+    ],
+    "cotton": [
+      230,
+      230
+    ],
+    "maize": [
+      278,
+      280
+    ],
+    "other": [
+      400,
+      400
+    ],
+    "pepper": [
+      140,
+      140
+    ],
+    "potato": [
+      170,
+      171
+    ],
+    "rice": [
+      473,
+      473
+    ],
+    "sugarcane": [
+      348,
+      350
+    ],
+    "tomato": [
+      692,
+      700
+    ]
+  }
+}

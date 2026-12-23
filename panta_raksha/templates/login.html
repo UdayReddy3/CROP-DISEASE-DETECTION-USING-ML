@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="/static/manifest.webmanifest"><meta name="theme-color" content="#183f30"><link rel="icon" href="/static/icon192.png"><title>PANTA RAKSHA</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div id="brand" data-page="scan"><svg viewBox="0 0 40 40" aria-hidden="true" width="38"><rect width="40" height="40" rx="13" fill="#18523c"/><path fill="#d9f490" d="M10 30Q3 11 31 8Q34 31 13 31L26 15Z"/></svg><span>PANTA <em>RAKSHA</em></span></div>
+<select id="lang" aria-label="Language / భాష / भाषा / மொழி / ഭാഷ / ಭಾಷೆ">
+<option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="ml">മലയാളം</option><option value="kn">ಕನ್ನಡ</option>
+</select></header>
+<main class="gateway">
+<article>
+<img src="/static/icon192.png" alt="" width="62">
+<h2 id="heading"></h2>
+<div class="switch"><button data-t="login" id="signin"></button><button id="signup" data-t="signup"></button></div>
+<form id="credentials" method="post">
+<label for="username" data-t="username"></label>
+<input id="username" name="username" required minlength="3" maxlength="48" autocomplete="username">
+<label for="password" data-t="password"></label>
+<input type="password" id="password" name="password" minlength="8" maxlength="128" required autocomplete="current-password">
+<small id="limits" data-t="limits"></small>
+<p role="alert" id="feedback"></p>
+<button class="primary" id="enter"></button>
+</form></article></main>
+<script type="application/json" id="words">{{words|tojson}}</script>
+<script src="/static/login.js"></script></body></html>

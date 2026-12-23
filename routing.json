@@ -1,0 +1,58 @@
+{
+  "cotton": {
+    "test": 230,
+    "rejected": 0,
+    "routed": 230,
+    "correct_full": 225,
+    "correct_lite_python": 220
+  },
+  "sugarcane": {
+    "test": 350,
+    "rejected": 5,
+    "routed": 345,
+    "correct_full": 339,
+    "correct_lite_python": 314
+  },
+  "maize": {
+    "test": 280,
+    "rejected": 2,
+    "routed": 278,
+    "correct_full": 266,
+    "correct_lite_python": 256
+  },
+  "potato": {
+    "test": 171,
+    "rejected": 4,
+    "routed": 166,
+    "correct_full": 165,
+    "correct_lite_python": 164
+  },
+  "pepper": {
+    "test": 140,
+    "rejected": 2,
+    "routed": 138,
+    "correct_full": 138,
+    "correct_lite_python": 137
+  },
+  "tomato": {
+    "test": 700,
+    "rejected": 10,
+    "routed": 685,
+    "correct_full": 682,
+    "correct_lite_python": 656
+  },
+  "chilli": {
+    "test": 79,
+    "rejected": 1,
+    "routed": 78,
+    "correct_full": 74,
+    "correct_lite_python": 74
+  },
+  "rice": {
+    "test": 473,
+    "rejected": 1,
+    "routed": 472,
+    "correct_full": 457,
+    "correct_lite_python": 403
+  }
+}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="/static/manifest.webmanifest"><meta name="theme-color" content="#183f30"><link rel="icon" href="/static/icon192.png"><title>PANTA RAKSHA</title><link rel="stylesheet" href="/static/style.css?v=profile5">
+</head>
+<body data-account="{{g.sid}}">
+<div id="workspace">
+{% macro icon(path) %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{path}}"/></svg>{% endmacro %}
+<header>
+<button id="openDrawer" aria-haspopup="dialog" aria-controls="drawer">{{icon('M3 5h18M3 12h18M3 19h18')}}<span class="sr" data-t="menu"></span></button>
+<button id="brand" data-page="scan"><svg viewBox="0 0 40 40" aria-hidden="true" width="38"><rect width="40" height="40" rx="13" fill="#18523c"/><path fill="#d9f490" d="M10 30Q3 11 31 8Q34 31 13 31L26 15Z"/></svg><span>PANTA <em>RAKSHA</em></span></button>
+<details id="menu"><summary><span class="sr" data-t="profile"></span><span aria-hidden="true">{{g.username[0]|upper}}</span></summary>
+<div id="popover"><small data-t="profile"></small><strong>{{g.username}}</strong>
+{% for key,path in [
+('settings','M3 7h5m4 0h9M3 17h10m4 0h4M8 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0m5 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0'),
+('appInfo','M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5m0-9v.3'),
+('theme','M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z'),
+('switchLang','M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18'),
+('faq','M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 3v.2'),
+('terms','M5 3h10l4 4v14H5zM9 11h6m-6 4h6M14 3v5h5'),
+('policies','M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM9 12l2 2 4-5')] %}
+<button data-panel="{{key}}" aria-haspopup="dialog">{{icon(path)}}<span data-t="{{key}}"></span>{% if key=='switchLang' %}<b id="currentLang"></b>{% endif %}</button>
+{% endfor %}
+<select hidden id="lang" aria-label="Language / భాష / भाषा / மொழி / ഭാഷ / ಭಾಷೆ">
+<option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="ml">മലയാളം</option><option value="kn">ಕನ್ನಡ</option>
+</select>
+<form method="post" action="/logout" id="logout"><button data-t="logout"></button></form></div></details></header>
+<dialog id="preferences" aria-labelledby="prefTitle">
+<div class="row"><h3 id="prefTitle"></h3><button id="exitPrefs">{{icon('M5 5l14 14M19 5 5 19')}}<span class="sr" data-t="dismiss"></span></button></div>
+<div id="prefBody"></div></dialog>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+<div class="row"><b id="drawerTitle">PANTA RAKSHA</b><button id="closeDrawer">{{icon('M5 5l14 14M19 5 5 19')}}<span class="sr" data-t="menu"></span></button></div>
+<nav>
+{% for key,path in [('scan','M3 11l9-8 9 8v10h-7v-7h-4v7H3z'),('stats','M3 3v18h18M8 16v-4m5 4V6m5 10V9'),('history','M3 5v5h5M3 10a9 9 0 1 1 1 7M12 7v5l4 2'),('weather','M5 13a5 5 0 1 1 9-4M9 1v2M1 10h2M3 4l1 1M7 20a4 4 0 0 1 0-8 6 6 0 0 1 11 1 3.5 3.5 0 0 1 0 7z'),('guide','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14'),('lab','M8 3h8M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8')] %}
+<button data-page="{{key}}">{{icon(path)}}<span data-t="{{'home' if key=='scan' else key}}"></span></button>
+{% endfor %}
+</nav>
+<button id="prepare" data-t="prepare"></button>
+</dialog>
+<main>
+<section id="scan">
+<div class="hero">
+<div><h1><span data-t="hiUser"></span> <bdi>{{g.username}}</bdi>!</h1><h2 data-t="welcomeHome"></h2>
+<p data-t="summaryHome"></p></div>
+<svg viewBox="0 0 460 220" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<circle cx="292" cy="87" r="54" fill="#ffcf70"/>
+<path fill="#b8d4ad" d="M0 210Q160 50 282 123Q380 51 470 60V230H0Z"/>
+<path fill="#719e78" d="M0 222Q230 132 460 86V230H0Z"/>
+<path fill="#a6ca64" d="M0 225Q156 81 460 200V225Z"/>
+<path fill="#f2dd86" d="M10 220Q220 130 460 141V220Z"/>
+<path fill="#5c915f" d="M180 220Q270 136 460 140Q300 161 251 220M282 220Q350 157 460 150V169Q380 180 353 220"/>
+<path fill="#265f48" d="M0 220Q195 155 374 220M352 220Q397 179 460 178V220"/>
+<g fill="#295d43"><path d="M391 140v-33c-33 9-13-83 3-84s33 87 3 84v33zm-34 3v-20c-28 2-10-68 2-68s30 68 3 68v20z"/></g>
+<path stroke="#41644a" stroke-width="3" fill="none" d="M129 59q10-1 16 8 5-9 15-8m17-21q7 0 11 6 4-6 11-6"/>
+</svg>
+</div>
+<div class="steps"><h3 data-t="how"></h3><ol>
+{% for key in ['stepPhoto','stepScan','stepCare'] %}<li><b>{{loop.index}}</b><span data-t="{{key}}"></span></li>{% endfor %}
+</ol></div>
+<article class="scanner">
+<div id="diagnose">
+<div class="scanHead"><h3 data-t="scan"></h3><select id="crop" aria-labelledby="cropLabel"><option value="auto" data-t="auto"></option>{% for key,name in crops.items() %}<option value="{{key}}" data-t="{{key}}">{{name}}</option>{% endfor %}</select><label class="sr" id="cropLabel" for="crop" data-t="crop"></label></div>
+<div class="methods"><button id="upload">{{icon('M12 16V3m-5 5 5-5 5 5M4 14v6h16v-6')}}<span data-t="uploadImage"></span></button><button id="camera">{{icon('M3 7h4l2-3h6l2 3h4v13H3z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0')}}<span data-t="snap"></span></button></div><input hidden id="capture" type="file" accept="image/*" capture="environment"><div id="zone">
+<input type="file" id="file" accept="image/png,image/jpeg,image/webp">
+<img hidden alt="" id="preview"><div id="hint"><strong data-t="photo"></strong><small>JPG · PNG · WebP · 8 MB</small></div>
+<span id="replace" hidden data-t="replace"></span>
+</div>
+<button class="primary" id="run" data-t="run" disabled></button></div>
+<div id="result" hidden></div>
+<div hidden id="tools">
+<div class="actions"><button id="why" data-t="explain"></button><button id="measure" data-t="area"></button></div>
+<div id="inspect" hidden><p id="help"></p><canvas id="view" width="448" height="448"></canvas>
+<div id="paint" hidden><div class="actions">
+<button id="join" data-t="close"></button><button id="mark" data-t="add"></button><button id="erase" data-t="erase"></button><button id="clear" data-t="reset"></button></div>
+<b id="reading"></b><button id="commit" data-t="save"></button></div></div></div><p id="scanError" role="alert"></p>
+</article><div class="quality"><h3 data-t="photoCheck"></h3><p data-t="photoNote"></p>
+<div aria-live="polite">{% for key in ['light','detail','sizeCheck'] %}<div class="row"><span data-t="{{key}}"></span><b id="{{key}}">—</b></div>{% endfor %}</div></div></section>
+<section id="chat" hidden>
+<article><div class="row"><strong data-t="chat"></strong><button id="fresh" data-t="newChat"></button></div>
+<div id="welcome"><img src="/static/icon192.png" width="52" alt=""><h2 data-t="intro"></h2></div>
+<div id="dialog" role="log"></div>
+<small id="context"></small>
+<form id="ask"><textarea rows="2" required id="question" maxlength="400"></textarea><button class="primary" data-t="send"></button></form>
+<div class="actions"><button id="mic" data-t="voice"></button><button id="speak" data-t="read"></button></div><small data-t="voiceNote"></small>
+<p role="alert" id="chatError"></p></article></section>
+<section id="weather" hidden>
+<aside><h2 data-t="weather"></h2><p data-t="gpsNote"></p>
+<button id="gps" class="primary" data-t="gps"></button>
+<form id="search"><input required id="place" maxlength="90" minlength="2"><button data-t="find"></button></form>
+<div id="places"></div></aside>
+<article><div id="forecast" aria-live="polite"></div>
+<p data-t="field"></p><a target="_blank" rel="noopener" href="https://open-meteo.com/">Open-Meteo</a></article></section>
+<section id="guide" hidden><aside><h2 data-t="guide"></h2><p data-t="warning"></p>
+<label for="book" data-t="crop"></label><select id="book"></select><p id="accuracy"></p></aside>
+<article id="conditions"></article></section>
+<section id="history" hidden><aside><h2 data-t="history"></h2><p data-t="privacy"></p><button data-t="delete" id="delete"></button></aside><div id="log"></div></section>
+<section id="stats" hidden>
+<div class="statsTitle"><h2 data-t="stats"></h2>
+<div class="filters"><select id="cropFilter" aria-labelledby="filterName"><option value="" data-t="everyCrop"></option>{% for key in crops %}<option value="{{key}}" data-t="{{key}}"></option>{% endfor %}</select>
+<select id="range" aria-labelledby="rangeName"><option value="0" data-t="allDates"></option><option value="7" data-t="week"></option><option value="30" data-t="month"></option></select>
+<span id="filterName" class="sr" data-t="crop"></span><span id="rangeName" class="sr" data-t="allDates"></span></div></div>
+<p data-t="analysisNote"></p><div id="metrics" aria-live="polite"></div>
+</section>
+<section id="lab" hidden><aside><h2 data-t="lab"></h2><p data-t="labNote"></p><p data-t="fertAdvice"></p><a rel="noopener" target="_blank" data-t="source" href="https://soilhealth.dac.gov.in/files/FAQ_Final_English.pdf"></a></aside>
+<article><form id="soilcalc">
+<label for="land" data-t="land"></label><input type="number" min="0.001" max="100000" step="any" required id="land">
+{% for id,label in [('n','N'),('p','P₂O₅'),('k','K₂O')] %}<label for="{{id}}">{{label}} · kg/ha</label><input id="{{id}}" type="number" required min="0" max="10000" step="any">{% endfor %}
+<strong style="grid-column:1/-1" data-t="chem"></strong><label for="ph">pH</label><input id="ph" type="number" min="0" max="14" step="any"><label for="carbon" data-t="carbon"></label><input id="carbon" type="number" min="0" max="100" step="any"><button class="primary" data-t="calculate"></button></form><div id="nutrients" aria-live="polite"></div></article></section>
+</main><footer><span data-t="privacy"></span> <span data-t="syncNote"></span></footer>
+</div>
+<button id="floatChat" data-page="chat"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16a9 9 0 1 1 4 4l-5 1z"/><path d="M8 10h8m-8 4h5"/></svg><span class="sr" data-t="chat"></span></button>
+
+<script type="application/json" id="data">{{config|tojson}}</script>
+<script src="/static/lite/ort.wasm.min.js"></script><script src="/static/controls.js?v=profile5"></script><script src="/static/plus.js?v=profile5"></script><script src="/static/home.js?v=profile5"></script><script src="/static/app.js?v=profile5"></script>
+<script src="/static/profile.js?v=profile5"></script></body></html>
